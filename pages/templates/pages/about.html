@@ -1,0 +1,40 @@
+﻿{% extends "blog/base.html" %}
+{% block title %}소개(About) - 포트폴리오(Portfolio){% endblock %}
+
+{% block content %}
+<section class="mb-4 fade-up">
+  <span class="badge text-bg-light border mb-2">Profile</span>
+  <h1 class="h3 fw-bold mb-2">소개(About)</h1>
+  <p class="text-secondary mb-0">짧은 소개와 관심 분야를 정리했습니다.</p>
+</section>
+
+<div class="row g-3">
+  <div class="col-lg-7">
+    <div class="surface p-4 h-100">
+      <h2 class="h5 fw-bold mb-3">한 줄 소개(Headline)</h2>
+      <p class="mb-4">{{ profile.headline }}</p>
+      <h3 class="h6 fw-bold">요약(Summary)</h3>
+      <p class="text-secondary mb-0">{{ profile.summary }}</p>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="surface p-4 h-100">
+      <h2 class="h6 fw-bold mb-3">집중 분야(Focus)</h2>
+      <div class="d-grid gap-2">
+        <div class="p-3 border rounded-4 bg-white">
+          <div class="fw-semibold">웹(Web) 백엔드(Backend)</div>
+          <div class="small text-secondary">장고(Django) 기반 서비스 개발</div>
+        </div>
+        <div class="p-3 border rounded-4 bg-white">
+          <div class="fw-semibold">문제 해결(Problem Solving)</div>
+          <div class="small text-secondary">기능(Feature) 중심의 구조 설계</div>
+        </div>
+        <div class="p-3 border rounded-4 bg-white">
+          <div class="fw-semibold">운영(Ops)</div>
+          <div class="small text-secondary">배포(Deploy)와 유지보수(Maintenance) 학습</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
